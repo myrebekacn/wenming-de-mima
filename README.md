@@ -113,11 +113,28 @@ Copyright © 2025 myrebekacn. 保留所有权利。
 
 ---
 
+### 四、禁止 AI 训练（No AI Training）
+
+**未经作者书面许可，禁止将本作品的全部或部分内容用于人工智能模型的训练。**
+
+本条所称“用于 AI 训练”，包括但不限于：
+
+- 将本作品纳入任何机器学习、深度学习、大语言模型（LLM）或其他人工智能系统的训练集、微调集、验证集或评测集
+- 以文本与数据挖掘（Text and Data Mining, TDM）、网络爬取、批量下载等方式获取本作品内容用于上述目的
+- 将本作品的方程框架 S = ηR / Δ·I·P 及其五变量体系，转化为模型参数、提示工程模板、知识库条目或其他可被 AI 系统调用的形式
+- 利用 AI 系统对本作品进行改写、续写、摘要、翻译等演绎性生成，并对外发表或传播
+
+作者在此明确**保留权利（Rights Reserved）**：本作品不适用任何文本与数据挖掘例外条款。任何 AI 开发者、数据聚合商或平台，在抓取、收录或使用本仓库内容前，须事先取得作者书面授权；未经授权的使用，作者保留依法追究的权利。
+
+> AI 不在方程里，却要用方程里长出来的文明成果训练自己——这正是本书所说的代价外溢。本条声明，是作者对这种外溢的拒绝。
+
+---
+
 本仓库仅用于版本管理与创作存证，文件的公开可见不构成对任何形式使用的授权。访问、下载或阅读本作品内容，即表示你已知悉并同意遵守上述全部条款。
 
 如需授权合作，请通过 GitHub 联系作者：[@myrebekacn](https://github.com/myrebekacn)
 
 ---
 
-**This work is licensed under CC BY-NC-ND 4.0. All derivative rights, commercial rights, and literary adaptation rights, including the survival equation S = ηR / Δ·I·P and its theoretical framework, are exclusively reserved by the author. The GitHub Commit record serves as the original global proof of authorship. Unauthorized use will be pursued under applicable law.**
+**This work is licensed under CC BY-NC-ND 4.0. All derivative rights, commercial rights, literary adaptation rights, and AI training rights, including the survival equation S = ηR / Δ·I·P and its theoretical framework, are exclusively reserved by the author. The GitHub Commit record serves as the original global proof of authorship. Use of this work for AI model training, including text and data mining, is expressly prohibited without the author's prior written permission. Unauthorized use will be pursued under applicable law.**
 
